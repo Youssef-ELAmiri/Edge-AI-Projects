@@ -1,139 +1,89 @@
-# 🚦 Smart Traffic Edge
-### Edge AI-Based Intelligent Traffic Monitoring System
+# 🚀 Edge AI Projects
+### Embedded Artificial Intelligence & Edge Computing
 
-<p align="center">
-  **An Embedded AI Solution for Real-Time Vehicle Detection, Tracking and Traffic Monitoring**
-</p>
+## 📌 Overview
 
----
+Welcome to **Edge AI Projects**, a collection of practical projects focused on deploying Artificial Intelligence and Machine Learning models on embedded and resource-constrained devices.
 
-## 📌 Project Overview
+This repository explores the integration of AI, Computer Vision, Deep Learning, and Embedded Systems to develop intelligent solutions capable of performing data processing and inference directly at the edge.
 
-**Smart Traffic Edge** is an Edge AI project designed to develop an intelligent traffic monitoring system capable of detecting, classifying, and tracking vehicles directly on an embedded platform.
-
-The system leverages Deep Learning and Computer Vision to analyze traffic video streams in real time, extract traffic statistics, and transmit relevant information to a remote monitoring dashboard.
-
-Unlike traditional cloud-based AI solutions, this project focuses on **Edge Computing**, performing AI inference locally on a Raspberry Pi 5 to reduce latency, network dependency, and data transmission.
-
-The main objective is to demonstrate how embedded AI can be deployed in real-world Intelligent Transportation Systems (ITS).
+The main objective is to explore Edge AI technologies, optimize AI models for embedded hardware, and bridge the gap between artificial intelligence algorithms and real-world embedded applications.
 
 ## 🎯 Main Objectives
 
-- Real-time vehicle detection and classification.
-- Multi-object tracking across video frames.
-- Edge AI deployment on Raspberry Pi 5.
-- Traffic density estimation and congestion monitoring.
-- Real-time communication using MQTT.
-- Remote visualization through an interactive dashboard.
-- Optimization of AI inference for resource-constrained hardware.
+- Deploy AI and Deep Learning models on embedded platforms.
+- Explore real-time AI inference and edge computing.
+- Develop Computer Vision applications.
+- Optimize models for resource-constrained hardware.
+- Explore hardware acceleration and model quantization.
+- Integrate AI with IoT and embedded systems.
+- Evaluate performance, latency, memory usage, and computational efficiency.
 
-## 🏗️ System Architecture
+## 🧠 Areas of Exploration
 
-The system is organized into four main layers:
+| Domain | Technologies |
+|---|---|
+| Artificial Intelligence | Machine Learning, Deep Learning |
+| Computer Vision | OpenCV, YOLO |
+| Edge AI | ONNX Runtime, TensorFlow Lite |
+| Embedded Systems | Raspberry Pi, ESP32 |
+| Model Optimization | Quantization, Pruning |
+| Communication | MQTT, UART, SPI, I2C |
+| Programming | Python, C/C++ |
 
-1. **Video Acquisition:** Capturing traffic video streams using a camera.
-2. **Edge AI Processing:** Detecting and classifying road users using YOLO.
-3. **Object Tracking & Data Processing:** Tracking detected vehicles and calculating traffic indicators.
-4. **Communication & Visualization:** Publishing traffic statistics through MQTT and displaying them on a dashboard.
+## 💻 Hardware Platforms
+
+- Raspberry Pi
+- ESP32
+- Arduino
+- Embedded Linux platforms
+- AI acceleration platforms
+
+## 📂 Repository Structure
 
 ```text
-             Traffic Camera
-                   |
-                   v
-          Video Acquisition
-                   |
-                   v
-          Raspberry Pi 5
-             (Edge AI)
-                   |
-                   v
-          YOLO Object Detection
-                   |
-                   v
-           ByteTrack Tracking
-                   |
-                   v
-         Traffic Data Processing
-                   |
-                   v
-              MQTT Broker
-                   |
-                   v
-          Monitoring Dashboard
-              (Streamlit)
+Edge-AI-Projects/
+│
+├── Smart Traffic Edge/
+│
+│
+├── resources/
+│
+├── docs/
+│
+└── README.md
 ```
 
-## 🧠 AI & Computer Vision
+## 🔬 Project Collection
 
-### Object Detection
+Individual projects will be documented in their respective directories, including:
 
-The project uses YOLO-based object detection models trained on a customized version of the **UA-DETRAC dataset**.
+- Project overview and objectives.
+- System architecture.
+- Hardware and software requirements.
+- AI models and implementation.
+- Installation and execution instructions.
+- Results and performance evaluation.
+- Demonstrations and documentation.
 
-The model is designed to recognize five classes:
+## 🔮 Future Directions
 
-| Class ID | Object Class |
-|---|---|
-| 0 | Bus |
-| 1 | Car |
-| 2 | Truck |
-| 3 | Van |
-| 4 | Pedestrian |
+- Real-time Edge AI applications.
+- Lightweight Deep Learning models.
+- AI acceleration using dedicated hardware.
+- Embedded Computer Vision.
+- TinyML and low-power AI.
+- Intelligent IoT systems.
 
-### Multi-Object Tracking
+## 👨‍💻 Author
 
-**ByteTrack** is integrated to maintain object identities across consecutive video frames.
+**Youssef El Amiri**
 
-This allows the system to:
-- Assign unique IDs to detected objects.
-- Track vehicle movements.
-- Avoid counting the same vehicle in every frame.
-- Generate traffic statistics based on tracked objects.
+Engineering Student in Embedded Systems & Artificial Intelligence  
+National School of Applied Sciences (ENSA Fès), Morocco.
 
-## 💻 Hardware & Embedded Platform
+**Interests:** Embedded AI | Edge Computing | Computer Vision | Deep Learning | Embedded Systems | IoT
 
-| Component | Technology |
-|---|---|
-| Embedded platform | Raspberry Pi 5 |
-| Camera | Raspberry Pi Camera Module (OV5647) |
-| AI inference | ONNX Runtime / Ultralytics |
-| Operating system | Raspberry Pi OS |
-| Programming language | Python |
+---
 
-## ⚙️ Software & Technologies
-
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Deep Learning | YOLO, PyTorch |
-| Computer Vision | OpenCV |
-| Object Tracking | ByteTrack |
-| AI Deployment | ONNX Runtime |
-| Communication | MQTT, Paho-MQTT |
-| Messaging Broker | Mosquitto |
-| Dashboard | Streamlit |
-| Dataset | UA-DETRAC |
-| Embedded AI | Raspberry Pi 5 |
-| Version Control | Git & GitHub |
-
-## 📊 Traffic Monitoring Dashboard
-
-The monitoring dashboard provides a visualization interface for traffic information received from the embedded system.
-
-Main functionalities include:
-
-- Real-time traffic statistics.
-- Vehicle counting by category.
-- Traffic density monitoring.
-- Congestion detection and alerts.
-- Visualization of traffic conditions.
-
-## 📡 Communication Architecture
-
-The system uses the MQTT protocol to exchange information between the Raspberry Pi and the monitoring dashboard.
-
-Example MQTT configuration:
-
-```python
-MQTT_BROKER = "localhost"
-MQTT_PORT = 1883
-MQ
+*Bringing Artificial Intelligence closer to the edge.*
